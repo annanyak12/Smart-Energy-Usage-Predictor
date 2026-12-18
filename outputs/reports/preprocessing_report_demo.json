@@ -1,0 +1,63 @@
+{
+  "source_file": "demo_sample.xlsx",
+  "source_type": ".xlsx",
+  "header": "missing - assumed standard UCI column order: Date, Time, Global_active_power, Global_reactive_power, Voltage, Global_intensity, Sub_metering_1, Sub_metering_2, Sub_metering_3",
+  "raw_rows": 80138,
+  "rows_dropped_bad_timestamp": 1,
+  "question_mark_values_per_column": {
+    "Global_active_power": 72,
+    "Global_reactive_power": 72,
+    "Voltage": 72,
+    "Global_intensity": 72,
+    "Sub_metering_1": 72,
+    "Sub_metering_2": 72,
+    "Sub_metering_3": 0
+  },
+  "non_numeric_or_missing_before_range_check": {
+    "Global_active_power": 72,
+    "Global_reactive_power": 72,
+    "Voltage": 72,
+    "Global_intensity": 72,
+    "Sub_metering_1": 72,
+    "Sub_metering_2": 72,
+    "Sub_metering_3": 72
+  },
+  "out_of_range_set_to_missing": {
+    "Global_active_power": 0,
+    "Global_reactive_power": 0,
+    "Voltage": 0,
+    "Global_intensity": 0,
+    "Sub_metering_1": 0,
+    "Sub_metering_2": 0,
+    "Sub_metering_3": 0
+  },
+  "duplicate_timestamps_dropped": 0,
+  "modal_interval_seconds": 60.0,
+  "fraction_rows_with_modal_interval": 1.0,
+  "rows_after_cleaning_before_regridding": 80137,
+  "grid_rows": 80137,
+  "missing_minutes_total": 72,
+  "missing_minutes_percent": 0.0898,
+  "missing_gap_count": 3,
+  "longest_missing_gap_minutes": 70,
+  "time_range": [
+    "2008-11-17 15:31:00",
+    "2009-01-12 07:07:00"
+  ],
+  "calendar_months_covered": [
+    1,
+    11,
+    12
+  ],
+  "coverage_warning": "Data covers fewer than 12 calendar months: seasonal behaviour is not represented.",
+  "decisions": [
+    "Raw file is read-only; nothing is overwritten.",
+    "Date+Time combined into one timestamp; unparseable rows dropped (counted above).",
+    "'?' and non-numeric values -> NaN. They are NOT filled or interpolated.",
+    "Values outside physical ranges -> NaN.",
+    "Sorted; duplicate timestamps keep the first row.",
+    "Reindexed to an exact 1-minute grid; missing minutes are explicit NaN.",
+    "Any training row whose feature window or 5-minute target window touches a NaN is removed (never imputed)."
+  ],
+  "is_demo_sample": true
+}

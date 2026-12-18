@@ -1,0 +1,73 @@
+{
+  "source_file": "household_power_consumption.csv",
+  "source_type": ".csv",
+  "delimiter": ",",
+  "header": "present",
+  "raw_rows": 1048575,
+  "rows_dropped_bad_timestamp": 0,
+  "question_mark_values_per_column": {
+    "Global_active_power": 4069,
+    "Global_reactive_power": 4069,
+    "Voltage": 4069,
+    "Global_intensity": 4069,
+    "Sub_metering_1": 4069,
+    "Sub_metering_2": 4069,
+    "Sub_metering_3": 0
+  },
+  "non_numeric_or_missing_before_range_check": {
+    "Global_active_power": 4069,
+    "Global_reactive_power": 4069,
+    "Voltage": 4069,
+    "Global_intensity": 4069,
+    "Sub_metering_1": 4069,
+    "Sub_metering_2": 4069,
+    "Sub_metering_3": 4069
+  },
+  "out_of_range_set_to_missing": {
+    "Global_active_power": 0,
+    "Global_reactive_power": 0,
+    "Voltage": 0,
+    "Global_intensity": 0,
+    "Sub_metering_1": 0,
+    "Sub_metering_2": 0,
+    "Sub_metering_3": 0
+  },
+  "duplicate_timestamps_dropped": 0,
+  "modal_interval_seconds": 60.0,
+  "fraction_rows_with_modal_interval": 1.0,
+  "rows_after_cleaning_before_regridding": 1048575,
+  "grid_rows": 1048575,
+  "missing_minutes_total": 4069,
+  "missing_minutes_percent": 0.3881,
+  "missing_gap_count": 39,
+  "longest_missing_gap_minutes": 3723,
+  "time_range": [
+    "2006-12-16 17:24:00",
+    "2008-12-13 21:38:00"
+  ],
+  "calendar_months_covered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "coverage_warning": null,
+  "decisions": [
+    "Raw file is read-only; nothing is overwritten.",
+    "Date+Time combined into one timestamp; unparseable rows dropped (counted above).",
+    "'?' and non-numeric values -> NaN. They are NOT filled or interpolated.",
+    "Values outside physical ranges -> NaN.",
+    "Sorted; duplicate timestamps keep the first row.",
+    "Reindexed to an exact 1-minute grid; missing minutes are explicit NaN.",
+    "Any training row whose feature window or 5-minute target window touches a NaN is removed (never imputed)."
+  ],
+  "is_demo_sample": false
+}

@@ -1,0 +1,152 @@
+{
+  "created": "2026-10-25T14:52:18",
+  "is_demo_sample_model": false,
+  "selected_model": "hist_gradient_boosting",
+  "model_file": "model.joblib",
+  "feature_columns": [
+    "gap_lag1",
+    "gap_lag2",
+    "gap_lag3",
+    "gap_lag5",
+    "gap_lag10",
+    "gap_lag15",
+    "gap_lag30",
+    "gap_lag60",
+    "gap_now",
+    "gap_roll5_mean",
+    "gap_roll5_median",
+    "gap_roll5_std",
+    "gap_roll5_min",
+    "gap_roll5_max",
+    "gap_roll15_mean",
+    "gap_roll15_median",
+    "gap_roll15_std",
+    "gap_roll15_min",
+    "gap_roll15_max",
+    "gap_roll60_mean",
+    "gap_roll60_median",
+    "gap_roll60_std",
+    "gap_roll60_min",
+    "gap_roll60_max",
+    "trend_mean5_minus_mean15",
+    "trend_mean15_minus_mean60",
+    "diff_1min",
+    "cv_roll15",
+    "minute_of_day_sin",
+    "minute_of_day_cos",
+    "day_of_week",
+    "is_weekend",
+    "Voltage",
+    "Global_intensity",
+    "Global_reactive_power",
+    "Sub_metering_1",
+    "Sub_metering_2",
+    "Sub_metering_3",
+    "Sub_metering_1_roll5_mean",
+    "Sub_metering_2_roll5_mean",
+    "Sub_metering_3_roll5_mean"
+  ],
+  "target": "Energy (Wh) in the 5 minutes AFTER the prediction minute: sum(kW[t+1..t+5])*1000/60",
+  "horizon_minutes": 5,
+  "data_time_range": [
+    "2006-12-16 17:24:00",
+    "2008-12-13 21:38:00"
+  ],
+  "split_boundaries": [
+    "2008-05-10 06:13:00",
+    "2008-08-26 23:50:00"
+  ],
+  "split_rows": {
+    "train": 729444,
+    "val": 156306,
+    "test": 156311
+  },
+  "data_info": {
+    "grid_rows": 1048575,
+    "usable_rows": 1042071,
+    "dropped_incomplete_feature_or_target_window": 6504
+  },
+  "hgb_best_iteration": 494,
+  "model_beats_best_baseline_on_validation": true,
+  "best_baseline": "baseline_persistence_last_reading",
+  "metrics": {
+    "validation": {
+      "baseline_persistence_last_reading": {
+        "MAE_Wh": 13.111273659467956,
+        "RMSE_Wh": 29.908166736048184,
+        "R2": 0.8169224858779031,
+        "mean_error_Wh": 0.009321266014852074,
+        "n": 156306
+      },
+      "baseline_recent_mean_5min": {
+        "MAE_Wh": 16.204597359400505,
+        "RMSE_Wh": 33.08350419701497,
+        "R2": 0.7759843148297203,
+        "mean_error_Wh": 0.016168544186073282,
+        "n": 156306
+      },
+      "baseline_recent_mean_15min": {
+        "MAE_Wh": 21.24883726408478,
+        "RMSE_Wh": 39.436342662817154,
+        "R2": 0.6816911719359372,
+        "mean_error_Wh": 0.02608327982563061,
+        "n": 156306
+      },
+      "random_forest": {
+        "MAE_Wh": 13.056929801061314,
+        "RMSE_Wh": 25.623739973614448,
+        "R2": 0.8656181989052492,
+        "mean_error_Wh": 2.2681871195815235,
+        "n": 156306
+      },
+      "hist_gradient_boosting": {
+        "MAE_Wh": 11.72153130935627,
+        "RMSE_Wh": 23.82602844300902,
+        "R2": 0.8838126805256445,
+        "mean_error_Wh": 0.7797588238287306,
+        "n": 156306
+      }
+    },
+    "test": {
+      "hist_gradient_boosting": {
+        "MAE_Wh": 12.173690765119636,
+        "RMSE_Wh": 25.147951186271587,
+        "R2": 0.9193582639464329,
+        "mean_error_Wh": 0.17544472820766388,
+        "n": 156311
+      },
+      "baseline_persistence_last_reading": {
+        "MAE_Wh": 13.2952058146535,
+        "RMSE_Wh": 31.438313177263215,
+        "R2": 0.8739702359581516,
+        "mean_error_Wh": -0.005366905288129616,
+        "n": 156311
+      },
+      "baseline_recent_mean_5min": {
+        "MAE_Wh": 16.82125382097875,
+        "RMSE_Wh": 35.62672843015556,
+        "R2": 0.8381522978104494,
+        "mean_error_Wh": -0.010081229223413913,
+        "n": 156311
+      },
+      "baseline_recent_mean_15min": {
+        "MAE_Wh": 23.177436430404484,
+        "RMSE_Wh": 43.62176651132145,
+        "R2": 0.7573606974400616,
+        "mean_error_Wh": -0.017760714184711587,
+        "n": 156311
+      }
+    }
+  },
+  "limitations": [
+    "Trained on one household only; not valid for other homes or for the DC fan prototype.",
+    "Predicts a 5-minute total; very short spikes (kettle, oven) are inherently hard to predict."
+  ],
+  "versions": {
+    "python": "3.11.8",
+    "sklearn": "1.9.1",
+    "pandas": "3.1.0",
+    "numpy": "2.4.6"
+  },
+  "train_seconds": 74.0
+}

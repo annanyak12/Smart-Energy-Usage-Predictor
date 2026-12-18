@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/prototype/*
+!data/prototype/.gitkeep
+config.local.json

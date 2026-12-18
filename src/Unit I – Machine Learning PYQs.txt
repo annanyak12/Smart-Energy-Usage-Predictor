@@ -1,0 +1,296 @@
+Unit I – Machine Learning PYQs
+The questions below are filtered according to your Unit I syllabus. I've included theory, numerical and algorithm-based questions, and excluded questions belonging to other units.
+1. Concept Learning Task
+Q1. We want to learn the concept "medium-built person" from examples. We are given the height and weight of \(m\) individuals, the training set. We are told for each [height, weight] pair if it is or not of medium built. We would like to learn this concept, i.e. produce an algorithm that in the future answers correctly if a pair [height, weight] represents / not a medium-built person. We are interested in knowing which value of \(m\) to use if we want to learn this concept well. Our concern is to characterize what we mean by well or good when evaluating learned concepts. Explain the suitable method to learn the above mentioned concept.
+
+Source: MACHINE LEARNING 7.pdf | 4 marks
+
+Q2. Apply FIND-S algorithm on the following dataset to find the maximally specific hypothesis.
+
+Source: MACHINE LEARNING 12.pdf | 2020 | Question 1(a)
+
+Q3. Write an algorithm which only considers Positive examples to find a hypothesis w.r.t. training data.
+
+Source: MACHINE LEARNING 19.pdf | 4 marks
+2. General-to-Specific Ordering of Hypotheses
+Q1. How do we represent the specific and general hypothesis? Give example with suitable dataset.
+
+Source: MACHINE LEARNING 2.pdf | 3 marks
+
+Q2. Apply Candidate Elimination (CE) algorithm on the following dataset.
+
+Source: MACHINE LEARNING 4.pdf | 5 marks
+
+Q3. Apply Candidate-Elimination Algorithm on training examples given in Table 1, and find out the class for ID 5 = (Headache = T, Fever = T, Vomiting = F) using majority voting.
+
+Source: MACHINE LEARNING 10.pdf | 5 marks
+
+Q4. Apply Candidate Elimination Algorithm on following examples, for classifying poisonous mushrooms.
+
+Features:
+- Color
+- Size
+- Shape
+- Humidity
+- Spore print
+- Surface
+Source: MACHINE LEARNING 15.pdf | 5 marks
+
+Q5. Apply Candidate Elimination (CE) algorithm and find hypothesis space in the concept learning task on the following dataset.
+
+Source: MACHINE LEARNING 21.pdf | 6 marks
+3. Version Spaces
+Q1. Define version space. Explain how the candidate elimination algorithm learns the target concept using version spaces.
+
+Source: MACHINE LEARNING 11.pdf | 5 marks
+4. Inductive Bias
+No separately worded question explicitly mentioning Inductive Bias was identified in the readable PYQ text.
+5. Decision Tree Learning
+A. Theory questions
+Q1. What is the role of Entropy and Information Gain in forming a Decision Tree?
+
+Source: MACHINE LEARNING 2.pdf | 2023 | Part of 10-mark question
+
+Q2. What is the role of Entropy and Information Gain in forming a Decision Tree? Draw a Decision Tree showing the expansion of root plus one node only for the following dataset for sanctioning the loan.
+
+Source: MACHINE LEARNING 3.pdf | 2022 | 10 marks
+B. Numerical and algorithm-based questions
+Q3. Use ID3 algorithm to construct the decision tree for the given dataset and write decision rules from the decision tree.
+
+Dataset: Classification of trees as Oak and Pine using Density, Grain and Hardness.
+
+Source: AI AND MACHINE LEARNING.pdf | 2022 | 7 marks
+
+Q4. Using ID3 algorithm, find out the Decision Tree for the data given in Table 1 and find out the class of ID 5 = (Headache = T, Fever = T, Vomiting = F).
+
+Source: MACHINE LEARNING 10.pdf | 2018 | 5 marks
+
+Q5. Construct the decision tree from the given examples that would be learned by the ID3 algorithm.
+
+Source: MACHINE LEARNING 12.pdf | 2019 | 7 marks
+
+Q6. Consider the dataset given below for classification of tree as Oak and Pine. Use ID3 algorithm to construct the full decision tree.
+
+Source: MACHINE LEARNING 13.pdf | 7 marks
+
+Q7. For the following training dataset with profit as target function with two classes , use ID3 decision tree learning algorithm to find the root node of the decision tree.
+
+Source: MACHINE LEARNING 14.pdf | 2023 | Question 1(a)
+
+Q8. Using ID3 algorithm, find the root of Decision Tree for the data given in Table 2.
+
+Source: MACHINE LEARNING 17.pdf | Question 1(b)
+
+Q9. Find out the root attribute by using ID3 for constructing decision tree for the following dataset.
+
+Source: MACHINE LEARNING 18.pdf | Question 1(b)
+
+Q10. Find out the root attribute by using ID3 for constructing decision tree for the following dataset.
+
+Source: MACHINE LEARNING 19.pdf | 6 marks
+
+Q11. Consider the below dataset and identify the attribute to be used as a root node to construct a decision tree.
+
+Source: MACHINE LEARNING 20.pdf | 5 marks
+
+Q12. Find out the root attribute for constructing decision tree for the following dataset.
+
+Source: MACHINE LEARNING 23.pdf | 2023 | 5 marks
+
+Q13. Greedily learn a decision tree using the ID3 algorithm and draw the decision tree.
+
+Source: MACHINE LEARNING 9.pdf | 2017 | 8 marks
+
+Q14. Apply Decision Tree Classifier algorithm in order to find out the root node of the tree and also construct the decision tree and decision rules. Annual Income is categorized into two categories [less than 80K and greater than 80K].
+
+Source: AI AND MACHINE LEARNING 1.pdf | 2022 | 7 marks
+
+Q15. Find out the root attribute by using ID3 for constructing decision tree for the given dataset. Calculate the entropy and information gain.
+
+Source: MACHINE LEARNING 11.pdf | 2022 | 5 marks
+
+Q16. Calculate the following for the given training examples:
+
+(i) What is the entropy of this collection of training examples with respect to the target function class?
+
+(ii) What is the information gain of attributes X, Y and Z relative to these training examples?
+
+(iii) What is overfitting in decision tree learning? List the methods used to handle the problem of overfitting.
+
+Source: MACHINE LEARNING 15.pdf | 2018 | 5 marks
+
+Q17. Calculate the following for the given dataset:
+
+(i) What is the entropy of this collection of training examples with respect to the target function classification? Comment on the entropy of this example.
+
+(ii) What is the information gain of A1 relative to these training examples?
+
+(iii) What is the information gain of A2 relative to these training examples?
+
+(iv) Construct a decision tree for the given dataset.
+
+Source: MACHINE LEARNING 16.pdf | 2019 | 7 marks
+
+Q18. Using ID3 algorithm, find the root attribute for constructing a decision tree for the following dataset.
+
+Source: Additional PDF – MCA Third Semester ML Test II | November 2025 | 5 marks
+
+Q19. Apply ID3 algorithm to find the root attribute for constructing a decision tree for the given dataset containing ChoiceBy, Range and MonthEnd attributes, with Whether to Buy as the target.
+
+Source: Additional PDF – MCA Third Semester ML Test I | September 2025 | Question 2
+
+6. Overfitting
+Q1. Compare Underfitting and Overfitting in Machine Learning process.
+
+Source: MACHINE LEARNING 2.pdf | 2023 | 2 marks
+
+Q2. When does Underfitting and Overfitting occur in the Machine Learning process? How can it be avoided? Draw the graphs based on the given data and show the Underfitted, Overfitted and Best-fit curves.
+
+Source: MACHINE LEARNING 3.pdf | 2022 | 5 marks
+
+Q3. What is overfitting in Decision Tree Learning? Describe K-Fold cross validation procedure for training and evaluation of a learning machine.
+
+Source: MACHINE LEARNING 5.pdf | 2019 | 5 marks
+
+Q4. How does overfitting occur in a Decision Tree? On which factors does it depend? Explain the methods to remove overfitting in Decision Tree.
+
+Source: MACHINE LEARNING 7.pdf | 2024 | 4 marks
+
+Q5. Identify the method required to overcome overfitting in Decision Tree with an example.
+
+Source: MACHINE LEARNING 8.pdf | 2022 | 5 marks
+
+Q6. State True or False with 1–2 line justification:
+
+(i) Overfitting is more likely when the set of training data is small.
+
+(ii) Overfitting is more likely when the hypothesis space is small.
+
+(iii) The ID3 algorithm is guaranteed to find the optimal decision tree.
+
+Source: MACHINE LEARNING 9.pdf | 2017 | 2 marks
+
+Q7. What is overfitting in Decision Tree Learning? List the methods used to handle the problem of overfitting.
+
+Source: MACHINE LEARNING 15.pdf | 2018 | Included in 5-mark question
+
+Q8. How can we identify underfitting and overfitting in Machine Learning models? Elucidate with an example. Suggest a few tips to address underfitting and overfitting issues.
+
+Source: MACHINE LEARNING 22.pdf | 2024 | 5 marks
+
+7. Cross Validation
+Q1. What are the different Cross-Validation techniques? Elaborate each in brief.
+
+Source: MACHINE LEARNING 2.pdf | 2023 | 5 marks
+
+Q2. Compare various Cross-Validation techniques for model evaluation and state which can be proven to be better. Explain with neat diagrams.
+
+Source: MACHINE LEARNING 3.pdf | 2022 | 6 marks
+
+Q3. Describe K-Fold cross validation procedure for training and evaluation of a learning machine.
+
+Source: MACHINE LEARNING 5.pdf | 2019 | Part of 5-mark question
+
+Q4. Illustrate with the help of a diagram how the K-Fold Cross-Validation method helps in evaluating the Machine Learning model's performance.
+
+Source: MACHINE LEARNING 11.pdf | 2022 | 4 marks
+
+Q5. Identify the need for K-Fold Cross-Validation technique.
+
+Source: MACHINE LEARNING 20.pdf | 2023 | 3 marks
+
+Q6. Explain the significance of the following terms:
+
+(i) Data Normalization.
+
+(ii) Cross-validation.
+
+Source: MACHINE LEARNING 23.pdf | 2023 | 4 marks
+8. Experimental Evaluation of Learning Algorithms
+A. Theory questions
+Q1. Let us consider, you might have performed training on any dataset by using any supervised Machine Learning algorithm. Now, it's time to evaluate the training algorithm. How will you evaluate it? State any FIVE measures of evaluating the algorithm with an example. Consider any values in the input.
+
+Source: MACHINE LEARNING 1.pdf | 2023 | 5 marks
+
+Q2. Let us consider, you might have performed training on any dataset by using any supervised Machine Learning algorithm. Now, it's time to evaluate the training algorithm. How will you evaluate it? State any FIVE measures of evaluating the algorithm with an example.
+
+Source: MACHINE LEARNING 8.pdf | 2022 | 5 marks
+
+Q3. Why do we need a Confusion Matrix for evaluation of a machine trained for a pattern recognition task?
+
+Source: MACHINE LEARNING 16.pdf | 2019 | 3 marks (part of an alternative question)
+
+Q4. Explain the concept of the Confusion Matrix. Determine the accuracy for the Random Forest classifier by analysis using the following confusion matrix.
+
+Source: MACHINE LEARNING 21.pdf | 2023 | 6 marks
+B. Numerical questions
+Q5. In a two-class problem, there are 60 samples of each class. A classifier classifies 45 of the As as As, and all 60 of the Bs as Bs. Form an Integer and Fractional Confusion Matrix for these results. Also calculate the accuracy of the classifier.
+
+Source: MACHINE LEARNING 16.pdf | 2019 | 3 marks
+
+Q6. For the following confusion matrix, find:
+
+(i) Accuracy.
+
+(ii) Kappa Value.
+
+(iii) F-measure.
+
+Source: MACHINE LEARNING 7.pdf | 2024 | 6 marks
+
+Q7. For the following confusion matrix, find:
+
+(i) Accuracy.
+
+(ii) F-measure.
+
+(iii) Kappa value.
+
+Source: MACHINE LEARNING 19.pdf | 2022 | 6 marks
+
+Q8. For the given confusion matrix, calculate:
+
+(i) Precision.
+
+(ii) Recall.
+
+(iii) Accuracy.
+
+(iv) F-measure.
+
+Source: MACHINE LEARNING 20.pdf | 2023 | 4 marks
+
+Q9. A two-class classification problem is given with 500 samples. Calculate recall, specificity, accuracy and precision using the given actual and predicted values.
+
+Source: MACHINE LEARNING 18.pdf | 2024 | 5 marks
+
+Q10. For the following confusion matrix, find:
+
+(i) Accuracy.
+
+(ii) Kappa Value.
+
+(iii) F-measure.
+
+Source: MACHINE LEARNING 23.pdf | 2023 | 6 marks
+
+Unit I – Important PYQ patterns
+Topic	PYQ coverage
+Concept Learning	FIND-S, concept identification
+General-to-Specific Ordering	Specific/general hypotheses, Candidate Elimination
+Version Spaces	Definition and Candidate Elimination
+Inductive Bias	No direct question identified
+Decision Tree Learning	ID3, entropy, information gain, tree construction
+Overfitting	Causes, identification and prevention
+Cross Validation	K-Fold and other validation techniques
+Experimental Evaluation	Evaluation measures, confusion matrix, accuracy, precision, recall, F-measure, Kappa
+
+Repeated and important questions
+1. ID3 Decision Tree: Appears in multiple papers, including 2017, 2018, 2019, 2022, 2023, 2024 and 2025.
+2. Candidate Elimination: Appears in 2018, 2022, 2023 and 2025 papers.
+3. Overfitting: Repeated in 2017, 2018, 2019, 2022 and 2024 papers.
+4. Cross Validation: Repeated in 2019, 2022 and 2023 papers.
+5. Evaluation measures and Confusion Matrix: Repeated in 2019, 2022, 2023 and 2024 papers.
+Filtering note: I also checked the additional PDF's Machine Learning papers from September and November 2025. Questions from its other subjects have been excluded. I have not added questions on PAC learning, KNN, neural networks or other topics belonging to different units.
+
+This completes the Unit I PYQ collection.

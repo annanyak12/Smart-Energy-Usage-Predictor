@@ -1,0 +1,153 @@
+{
+  "created": "2026-10-14T18:44:50",
+  "is_demo_sample_model": true,
+  "selected_model": "random_forest",
+  "model_file": "model_demo.joblib",
+  "feature_columns": [
+    "gap_lag1",
+    "gap_lag2",
+    "gap_lag3",
+    "gap_lag5",
+    "gap_lag10",
+    "gap_lag15",
+    "gap_lag30",
+    "gap_lag60",
+    "gap_now",
+    "gap_roll5_mean",
+    "gap_roll5_median",
+    "gap_roll5_std",
+    "gap_roll5_min",
+    "gap_roll5_max",
+    "gap_roll15_mean",
+    "gap_roll15_median",
+    "gap_roll15_std",
+    "gap_roll15_min",
+    "gap_roll15_max",
+    "gap_roll60_mean",
+    "gap_roll60_median",
+    "gap_roll60_std",
+    "gap_roll60_min",
+    "gap_roll60_max",
+    "trend_mean5_minus_mean15",
+    "trend_mean15_minus_mean60",
+    "diff_1min",
+    "cv_roll15",
+    "minute_of_day_sin",
+    "minute_of_day_cos",
+    "day_of_week",
+    "is_weekend",
+    "Voltage",
+    "Global_intensity",
+    "Global_reactive_power",
+    "Sub_metering_1",
+    "Sub_metering_2",
+    "Sub_metering_3",
+    "Sub_metering_1_roll5_mean",
+    "Sub_metering_2_roll5_mean",
+    "Sub_metering_3_roll5_mean"
+  ],
+  "target": "Energy (Wh) in the 5 minutes AFTER the prediction minute: sum(kW[t+1..t+5])*1000/60",
+  "horizon_minutes": 5,
+  "data_time_range": [
+    "2008-11-17 15:31:00",
+    "2009-01-12 07:07:00"
+  ],
+  "split_boundaries": [
+    "2008-12-26 16:01:00",
+    "2009-01-03 23:32:00"
+  ],
+  "split_rows": {
+    "train": 55858,
+    "val": 11966,
+    "test": 11971
+  },
+  "data_info": {
+    "grid_rows": 80137,
+    "usable_rows": 79805,
+    "dropped_incomplete_feature_or_target_window": 332
+  },
+  "hgb_best_iteration": 97,
+  "model_beats_best_baseline_on_validation": false,
+  "best_baseline": "baseline_persistence_last_reading",
+  "metrics": {
+    "validation": {
+      "baseline_persistence_last_reading": {
+        "MAE_Wh": 10.620528057110503,
+        "RMSE_Wh": 28.58319556430797,
+        "R2": 0.8930173866279535,
+        "mean_error_Wh": -0.0044289349354012806,
+        "n": 11966
+      },
+      "baseline_recent_mean_5min": {
+        "MAE_Wh": 13.54625083713573,
+        "RMSE_Wh": 32.103573811585846,
+        "R2": 0.8650420714150097,
+        "mean_error_Wh": -0.00798344903021737,
+        "n": 11966
+      },
+      "baseline_recent_mean_15min": {
+        "MAE_Wh": 20.483525034059515,
+        "RMSE_Wh": 41.34593804538118,
+        "R2": 0.7761498755119489,
+        "mean_error_Wh": -0.02519339214454382,
+        "n": 11966
+      },
+      "random_forest": {
+        "MAE_Wh": 12.031611543898032,
+        "RMSE_Wh": 25.986166742867866,
+        "R2": 0.9115747934774914,
+        "mean_error_Wh": 0.6898792598173461,
+        "n": 11966
+      },
+      "hist_gradient_boosting": {
+        "MAE_Wh": 12.2212691507688,
+        "RMSE_Wh": 25.13462972747062,
+        "R2": 0.9172750287840085,
+        "mean_error_Wh": 1.507400832915106,
+        "n": 11966
+      }
+    },
+    "test": {
+      "random_forest": {
+        "MAE_Wh": 13.416680388134145,
+        "RMSE_Wh": 29.16852771433324,
+        "R2": 0.9062181157468091,
+        "mean_error_Wh": 0.3481659112244921,
+        "n": 11971
+      },
+      "baseline_persistence_last_reading": {
+        "MAE_Wh": 13.015421211644826,
+        "RMSE_Wh": 32.902796188445805,
+        "R2": 0.8806683758226169,
+        "mean_error_Wh": 0.0011448223243708917,
+        "n": 11971
+      },
+      "baseline_recent_mean_5min": {
+        "MAE_Wh": 16.37527960829145,
+        "RMSE_Wh": 36.98583988635516,
+        "R2": 0.8492140392216843,
+        "mean_error_Wh": 0.009815875693835787,
+        "n": 11971
+      },
+      "baseline_recent_mean_15min": {
+        "MAE_Wh": 24.393906087208567,
+        "RMSE_Wh": 47.78539291356788,
+        "R2": 0.7483017130643335,
+        "mean_error_Wh": 0.03591785633258279,
+        "n": 11971
+      }
+    }
+  },
+  "limitations": [
+    "Trained on one household only; not valid for other homes or for the DC fan prototype.",
+    "Predicts a 5-minute total; very short spikes (kettle, oven) are inherently hard to predict.",
+    "If the data covers fewer than 12 months, seasons are under-represented."
+  ],
+  "versions": {
+    "python": "3.13.16",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3"
+  },
+  "train_seconds": 17.7
+}
